@@ -40,7 +40,8 @@ The second scene is the city street. There would be obstacles generated randomly
 * Keyboard space - The player interacts with the environment
 
 # Game Gallary
-[small](https://user-images.githubusercontent.com/71908371/211210377-2d6e1425-5222-4fde-84bc-2bd2e439e501.png)
+![image](https://user-images.githubusercontent.com/71908371/211210517-038a35b8-6858-40d2-96e3-b7904cbe0817.png)
+
 
 
 
