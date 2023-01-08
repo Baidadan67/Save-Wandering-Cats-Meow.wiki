@@ -20,8 +20,8 @@ Given the situation of the stray cats, it is suggested that cat lovers could ado
 In this video game, player could control a character to catch different stray cats in the city and bring them back to home. We want to promote the adoption of stray cats in this way.
 
 # Game Control
-Keyboard left key - Player move left
-Keyboard right key - Player move right
+Keyboard arrow key left → - Player move left
+Keyboard right arrow key - Player move right
 Keyboard up key - Player move up
 Keyboard down key - Player move down
 
