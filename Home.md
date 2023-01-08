@@ -16,3 +16,5 @@ Given the situation of the stray cats, it is suggested that cat lovers could ado
 
 In this video game, player could control a character to catch different stray cats.
 
+# Game Conrol
+
