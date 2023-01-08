@@ -14,7 +14,9 @@ The proliferation of stray cats in city is a continues problem. The article [Str
 
 Given the situation of the stray cats, it is suggested that cat lovers could adopt stray cats instead of buying. Our team was inspired by this and designed this video game -- Save-Wandering-Cats-Meow
 
-In this video game, player could control a character to catch different stray cats in the city and bring them back to home. 
+In this video game, player could control a character to catch different stray cats in the city and bring them back to home. We want to promote the adoption of stray cats in this way.
 
 # Game Control
+
+
 
