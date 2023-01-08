@@ -40,7 +40,7 @@ The second scene is the city street. There would be obstacles generated randomly
 * Keyboard space - The player interacts with the environment
 
 # Engine used
-Godot
+Godot v3.5.1
 
 
 
