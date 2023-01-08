@@ -24,7 +24,7 @@ Except for the starting page, there are two main scene in Save-Wandering-Cats-Me
 
 The first scene is the character's home, where he could live with cats he caught. However, there is a limitation of the number of cats you could own. The character could went out to catch more cats and bring them home by clicking space at the door in the right.
 
-The second scene is the city street. There would be obstacles generated randomly in the street. The characters will be blocked by the obstacles but not the cats. When the character reached the cats and press space, there is a chance for the cat to flee. Each time the cat flee, the cat head in the upper-right of the game will reduce by 1. When all the cat heads are used up, the character could catch the cat for sure next time.
+The second scene is the city street. There would be obstacles generated randomly in the street. The characters will be blocked by the obstacles but not the cats. When the character reached the cats and press space, there is a chance for the cat to flee. Each time the cat flee, the cat head in the upper-right of the game will reduce by 1. When all the cat heads are used up, the character could catch the cat for sure next time. The new cat caught by the player would appear in his home if the limit of cat number is not reached in his home.
 
 
 # Game Control
