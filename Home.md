@@ -44,11 +44,11 @@ The second scene is the city street. There would be obstacles generated randomly
 ![image](https://user-images.githubusercontent.com/71908371/211210527-a5c89bac-ed2a-4f8f-854b-e0f46ebbb2aa.png)
 ![image](https://user-images.githubusercontent.com/71908371/211210542-5594662d-9b0f-4010-ba52-0651f29ff826.png)
 
+[YouTube Demo](https://youtu.be/iUY_7IWlzso)
+
 # Click and Play! 
 
 [Save-Wandering-Cats-Meow](https://extension.usu.edu/wildlife-interactions/featured-animals/other-animal-topics/straycats)
-
-[YouTube Demo](https://youtu.be/iUY_7IWlzso)
 
 # Engine used
 Godot v3.5.1
