@@ -1,0 +1,1 @@
+Our teammetas are all animal lovers. We want to let people discover the cuteness of kittens through this small game, so that people can treat kittens and other animals kindly, and advocate the core concept of adoption instead of buying.
