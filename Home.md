@@ -8,5 +8,6 @@ Welcome to the Save-Wandering-Cats-Meow wiki!
 |Lingrui Zhou|ling-rui|Z Lily#2780|
 |Vivian Liang|thecatinbox|The Cat#9098|
 # Introduction
-This video game aims to bring people's attention to the proliferation of stray cats. The proliferation of stray cats in city is a continues problem.
+This video game aims to bring people's attention to the proliferation of stray cats. 
+The proliferation of stray cats in city is a continues problem.
 
