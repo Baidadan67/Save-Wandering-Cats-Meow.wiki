@@ -9,5 +9,6 @@ Welcome to the Save-Wandering-Cats-Meow wiki!
 |Vivian Liang|thecatinbox|The Cat#9098|
 # Introduction
 This video game aims to bring people's attention to the proliferation of stray cats. 
-The proliferation of stray cats in city is a continues problem.
+
+The proliferation of stray cats in city is a continues problem. As stated in research, A single female may produce as many as 3 litters each year with 2 to 4 kittens per litter, with the capacity to successfully raise as many as 12 offspring in any given year [Stray Cats](https://extension.usu.edu/wildlife-interactions/featured-animals/other-animal-topics/straycats). The growth of population of stray cats may cause a set of problems. the number of stray and feral cats in an environment can quickly overwhelm the natural resources by increasing competition with native predators and depleting populations of local  prey species [Stray Cats](https://extension.usu.edu/wildlife-interactions/featured-animals/other-animal-topics/straycats).
 
